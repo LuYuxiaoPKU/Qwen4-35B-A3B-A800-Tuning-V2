@@ -1,0 +1,16 @@
+# Batch 5: lossless check + replicate best combo (nvfp4 head + humming + PMU64 + ms32) + repeat ref for noise.
+# Control for noise: b4_ref (nvfp4 + PMU64 + ms8), b3_dh_nvfp4wo (nvfp4, no PMU, ms8).
+# 1) no-spec baseline: target-only greedy outputs must equal spec outputs bit-for-bit (prompt set)
+b5_nospec|MAXSEQS=8 EXTRA_ARGS='--prefix-match-unit 64' SPEC_CONFIG=''|lossless
+# 2) plain K=3 nvfp4 reference for same prompt set (spec greedy)
+b5_k3ref|MAXSEQS=8 EXTRA_ARGS='--prefix-match-unit 64' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lossless
+# 3) best combo: nvfp4 + humming + PMU64 + ms16 (+ capture 64 default holds 16x4=64)
+b5_best_ms16|MAXSEQS=16 MOE_BACKEND=humming EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,warmttft_8000_4,agent_c16,decode_c16
+# 4) best combo at ms32 + capture 128
+b5_best_ms32|MAXSEQS=32 MOE_BACKEND=humming EXTRA_ARGS='--prefix-match-unit 64 --max-cudagraph-capture-size 128 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,warmttft_8000_4,agent_c16,decode_c16,agent_c32,decode_c32
+# 5) repeat b4_ref for noise estimate (same config as b4_ref)
+b5_ref_rep|MAXSEQS=8 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,agent_c16,decode_c16
+# 6) humming + ms32 without capture bump (does capture 128 matter?) - check via agent_c32/decode_c32
+b5_hum_ms32_nocap|MAXSEQS=32 MOE_BACKEND=humming EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|agent_c16,decode_c16,agent_c32,decode_c32
+# 7) K54 on humming+nvfp4 (content-hungry K on best base)
+b5_k54_hum|MAXSEQS=8 MOE_BACKEND=humming EXTRA_ARGS='--prefix-match-unit 64' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":5,"index_share_for_mtp_iteration":true,"num_speculative_tokens_per_batch_size":[[1,1,5],[2,64,3]],"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits2_c1,code_c1,digits_c1,prose_c1,niah8k,digits_c8,digits2_c8,code_c8

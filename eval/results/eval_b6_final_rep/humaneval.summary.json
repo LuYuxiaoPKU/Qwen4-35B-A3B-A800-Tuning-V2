@@ -1,0 +1,10 @@
+{
+ "suite": "humaneval",
+ "n": 164,
+ "pass": 156,
+ "pass_rate": 0.9512,
+ "n_valid": 164,
+ "errors": 0,
+ "avg_completion_tokens": 275.8,
+ "avg_reasoning_tokens": 0.0
+}

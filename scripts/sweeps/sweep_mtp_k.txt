@@ -1,0 +1,7 @@
+e4_mtp_k1|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":1,"index_share_for_mtp_iteration":true}'|digits_c1,code_c1,prose_c1,digits_c8,code_c8,niah8k
+e5_mtp_k2|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":2,"index_share_for_mtp_iteration":true}'|digits_c1,code_c1,prose_c1,digits_c8,code_c8,niah8k
+e6_mtp_k4|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":4,"index_share_for_mtp_iteration":true}'|digits_c1,code_c1,prose_c1,digits_c8,code_c8,niah8k
+e7_mtp_k5|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":5,"index_share_for_mtp_iteration":true}'|digits_c1,code_c1,prose_c1,digits_c8,code_c8,niah8k
+e8_mtp_k6|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":6,"index_share_for_mtp_iteration":true}'|digits_c1,code_c1,prose_c1,digits_c8,code_c8,niah8k
+e9_mtp_k7|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":7,"index_share_for_mtp_iteration":true}'|digits_c1,code_c1,prose_c1,digits_c8,code_c8,niah8k
+e10_mtp_k3_noshare|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":false}'|digits_c1,code_c1,prose_c1,digits_c8,code_c8,niah8k

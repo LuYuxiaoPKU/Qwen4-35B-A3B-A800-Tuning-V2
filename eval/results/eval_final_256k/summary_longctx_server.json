@@ -1,0 +1,12 @@
+{
+ "longctx_niah": {
+  "suite": "longctx_niah",
+  "n": 36,
+  "pass": 36,
+  "pass_rate": 1.0,
+  "n_valid": 36,
+  "errors": 0,
+  "avg_completion_tokens": 24.6,
+  "avg_reasoning_tokens": 0.0
+ }
+}

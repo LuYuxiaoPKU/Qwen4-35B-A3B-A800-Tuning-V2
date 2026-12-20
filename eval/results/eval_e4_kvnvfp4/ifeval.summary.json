@@ -1,0 +1,8 @@
+{
+ "suite": "ifeval",
+ "n": 541,
+ "strict": 0.7893,
+ "loose": 0.8355,
+ "inst_rate_strict": 0.8537,
+ "inst_rate_loose": 0.8897
+}

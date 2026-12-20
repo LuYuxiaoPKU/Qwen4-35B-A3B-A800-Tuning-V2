@@ -1,0 +1,10 @@
+{
+ "suite": "aime25",
+ "n": 30,
+ "pass": 20,
+ "pass_rate": 0.6667,
+ "n_valid": 30,
+ "errors": 0,
+ "avg_completion_tokens": 3997.7,
+ "avg_reasoning_tokens": 3549.1
+}

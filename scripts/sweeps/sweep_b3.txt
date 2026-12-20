@@ -1,0 +1,19 @@
+# Batch 3 levers. Control is b2_k3_ctl (MAXSEQS=8, K=3 share). All lines keep MAXSEQS=8.
+# 1) draft lm_head online quantization, weight-only W8A16 fp8 via dict QuantSpec (activation:null), K=3
+b3_dh_fp8wo|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":{"weight":"fp8_per_channel_static","activation":null}}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 2) draft lm_head int8 per-channel weight-only (MarlinLinearKernel expected on SM80)
+b3_dh_int8|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":{"weight":"int8_per_channel_static","activation":null}}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 3) draft lm_head nvfp4 weight-only (W4A16)
+b3_dh_nvfp4wo|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 4) humming grouped gemm variant
+b3_humming_grouped|MAXSEQS=8 MOE_BACKEND=humming EXTRA_ENV='VLLM_HUMMING_MOE_GEMM_TYPE=grouped' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 5) GDN decode kernel triton variant
+b3_gdn_triton|MAXSEQS=8 EXTRA_ENV='VLLM_GDN_DECODE_KERNEL=triton' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 6) K schedule: K=3 at bs=1 (structured digits dense), K=4 at bs>=2
+b3_ksched_3_4|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":4,"index_share_for_mtp_iteration":true,"num_speculative_tokens_per_batch_size":[[1,1,3],[2,64,4]]}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 7) K schedule: K=5 at bs=1 (long-context best), K=4 at bs>=2
+b3_ksched_5_4|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":5,"index_share_for_mtp_iteration":true,"num_speculative_tokens_per_batch_size":[[1,1,5],[2,64,4]]}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 8) agent-serving probe reference (on top of K=3 control, plus per-request spec metrics)
+b3_agent_k3met|MAXSEQS=8 EXTRA_ARGS='--per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,warmttft_8000_4,agent_c16,decode_c16
+# 9) agent-serving at high VMEM capacity (GMEM 0.90 -> +14% KV) for c16/c32
+b3_agent_gmem090|MAXSEQS=8 GMEM=0.90 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,warmttft_8000_4,agent_c16,decode_c16

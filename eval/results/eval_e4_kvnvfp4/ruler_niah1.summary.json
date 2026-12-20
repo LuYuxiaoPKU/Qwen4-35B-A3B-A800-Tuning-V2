@@ -1,0 +1,10 @@
+{
+ "suite": "ruler_niah1",
+ "n": 50,
+ "pass": 50,
+ "pass_rate": 1.0,
+ "n_valid": 50,
+ "errors": 0,
+ "avg_completion_tokens": 25.1,
+ "avg_reasoning_tokens": 0.0
+}

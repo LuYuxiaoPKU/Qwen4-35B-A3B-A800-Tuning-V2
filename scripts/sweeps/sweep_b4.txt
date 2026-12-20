@@ -1,0 +1,18 @@
+# Batch 4: nvfp4 draft lm_head as new base + hybrid prefix-match-unit (PMU=64) + agent concurrency.
+# Control references: b3_agent_k3met (K=3, no nvfp4, no PMU: warmttft warm=88.5ms, agent_c16=1134.8, decode_c16=1733.6)
+#                     b3_dh_nvfp4wo (K=3 + nvfp4 head, MAXSEQS=8, standard scenarios only)
+# SPEC below = MTP K=3 share + nvfp4_weight_only draft lm_head (single-line JSON, no spaces)
+# 1) new reference config: nvfp4 draft head + PMU 64 + spec metrics, MAXSEQS=8
+b4_ref|MAXSEQS=8 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,warmttft_8000_4,warmttft_2000_4,agent_c16,decode_c16,agent_c32,decode_c32
+# 2) concurrency: MAXSEQS=16 (agent c16 no longer queued in 2 waves; c32 in 2 waves)
+b4_ms16|MAXSEQS=16 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,digits_c8,digits2_c8,prefill_5000,warmttft_8000_4,agent_c16,decode_c16,agent_c32,decode_c32
+# 3) concurrency: MAXSEQS=32 + max-cudagraph-capture-size 128 so 32 req x q=4 (128 tok) has FULL decode graphs
+b4_ms32|MAXSEQS=32 EXTRA_ARGS='--prefix-match-unit 64 --max-cudagraph-capture-size 128 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,digits_c8,digits2_c8,prefill_5000,warmttft_8000_4,agent_c16,decode_c16,agent_c32,decode_c32
+# 4) humming MoE backend combined with nvfp4 head (b2_humming was +2.7% single-stream over K3 ctl)
+b4_humming|MAXSEQS=8 MOE_BACKEND=humming EXTRA_ARGS='--prefix-match-unit 64' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# 5) mamba shared-prefix junction checkpoint (only active when PMU < mamba block size) on top of PMU 64
+b4_spc|MAXSEQS=8 EXTRA_ARGS='--prefix-match-unit 64 --enable-mamba-shared-prefix-checkpoint --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|warmttft_8000_4,warmttft_2000_4,agent_c16,decode_c16
+# 6) content-hungry K: K=5 at bs=1 (count/niah-like content +22%) and K=3 at bs>=2, on nvfp4 base
+b4_k54|MAXSEQS=8 EXTRA_ARGS='--prefix-match-unit 64' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":5,"index_share_for_mtp_iteration":true,"num_speculative_tokens_per_batch_size":[[1,1,5],[2,64,3]],"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,niah8k,digits_c8,digits2_c8,code_c8
+# 7) async scheduling off (check whether auto-enabled async scheduling helps or hurts on this stack)
+b4_async_off|MAXSEQS=8 EXTRA_ARGS='--prefix-match-unit 64 --no-async-scheduling' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k

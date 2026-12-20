@@ -1,0 +1,3 @@
+# Batch 10b: control for b10 HiSparse — same ms64 recipe WITHOUT --prefix-match-unit 64 (HiSparse forbids pmu64).
+# Isolates "loss of fine-grained prefix hit (pmu64)" from "HiSparse host-KV overhead" on agent/warm scenarios.
+b10b_nopmu64|MAXSEQS=64 GMEM=0.90 MOE_BACKEND=humming EXTRA_ARGS='--per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,code_c1,digits2_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,warmttft_8000_4,agent_c16,decode_c16,agent_c32,decode_c32,agent_c64,decode_c64

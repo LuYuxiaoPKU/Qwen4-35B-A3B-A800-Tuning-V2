@@ -1,0 +1,10 @@
+{
+ "suite": "gsm8k",
+ "n": 1319,
+ "pass": 1278,
+ "pass_rate": 0.9689,
+ "n_valid": 1319,
+ "errors": 0,
+ "avg_completion_tokens": 216.1,
+ "avg_reasoning_tokens": 59.2
+}

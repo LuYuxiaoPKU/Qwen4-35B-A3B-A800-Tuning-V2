@@ -1,0 +1,38 @@
+{
+  "probe_exe": "/data/q4/bench_q4/ki/probe_hc.sh",
+  "probe_args": [
+    "--visit-file", "{visit_file}",
+    "--proj", "{proj}",
+    "--base", "{base}",
+    "--cands", "{cands}",
+    "--reps", "{reps}",
+    "--warmup", "{warmup}",
+    "--batch", "{batch}"
+  ],
+  "base_arm": "base",
+  "candidate_arms": ["up_w8", "up_s3", "up_k64"],
+  "projects": ["up_gate_mix", "down_silu", "combine_norm", "gate_mix"],
+  "visit_sets": {
+    "up_fast": "visits/visits_up_fast.txt",
+    "up_slow": "visits/visits_up_slow.txt",
+    "down_fast": "visits/visits_down_fast.txt",
+    "down_slow": "visits/visits_down_slow.txt",
+    "cn_fast": "visits/visits_cn_fast.txt",
+    "cn_slow": "visits/visits_cn_slow.txt"
+  },
+  "protocol": {
+    "row_regex": "KI v=(?P<visit>\\d+) L=(?P<layer>\\d+) P=(?P<proj>\\S+) arm=(?P<arm>\\S+) us=(?P<us>[\\d.]+) lo=(?P<lo>[\\d.]+) hi=(?P<hi>[\\d.]+) p10=(?P<p10>[\\d.]+) p90=(?P<p90>[\\d.]+) exact=(?P<exact>-?\\d+) role=(?P<role>\\S+)",
+    "pair_regex": "KI_PAIR v=(?P<visit>\\d+) L=(?P<layer>\\d+) P=(?P<proj>\\S+) arm=(?P<arm>\\S+) b=(?P<b>[\\d.]+) c=(?P<c>[\\d.]+)",
+    "summary_regex": "#KISUM visits=(?P<visits>\\d+) measured=(?P<measured>\\d+) total_ms=(?P<total_ms>[\\d.]+)(?: preempt=(?P<preempt>[\\d.]+))?"
+  },
+  "thresholds": {
+    "fast_max_ratio": 1.02,
+    "slow_min_robust_wins": 3,
+    "min_stable_visits": 3,
+    "stable_tol_p10": 0.02,
+    "sign_suspect": 0.55,
+    "preempt_noisy": 0.10,
+    "preempt_pause": 0.20,
+    "timeout_s": 900
+  }
+}

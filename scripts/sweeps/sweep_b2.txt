@@ -1,0 +1,17 @@
+# Batch 2 levers. Baseline reference is e3 (MAXSEQS=8, MTP K=3 share) unless noted.
+# All scenarios include digits2 and prefill_5000 this time.
+b2_humming|MAXSEQS=8 MOE_BACKEND=humming SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+b2_nosharedstream|MAXSEQS=8 EXTRA_ENV='VLLM_DISABLE_SHARED_EXPERTS_STREAM=1' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+b2_share_thr128|MAXSEQS=8 EXTRA_ENV='VLLM_SHARED_EXPERTS_STREAM_TOKEN_THRESHOLD=128' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+b2_drafthead_fp8|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"fp8"}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+b2_mnt4096|MAXSEQS=8 MNT=4096 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+b2_mnt16384|MAXSEQS=8 MNT=16384 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+b2_gmem090|MAXSEQS=8 GMEM=0.90 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# K schedule: K=1 at batch 1 (digits/prose c1), K=4 for batches>=2 (code c8 / general)
+b2_ksched_1_4|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":4,"index_share_for_mtp_iteration":true,"num_speculative_tokens_per_batch_size":[[1,1,1],[2,64,4]]}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# control: K=3 without share on the full scenario set (compare with e3 incl. prefill/digits2)
+b2_k3_ctl|MAXSEQS=8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# no-spec control on full scenario set (baseline for quality/perf comparison)
+b2_nospec_ctl|MAXSEQS=8 MTP=0|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k
+# lossy KV fp8 candidate
+b2_kvfp8|MAXSEQS=8 KV_DTYPE=fp8 SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'|digits_c1,digits2_c1,code_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k

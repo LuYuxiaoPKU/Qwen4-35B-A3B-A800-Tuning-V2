@@ -1,0 +1,318 @@
+{
+ "ts": "2026-12-20 04:39:05",
+ "host": "127.0.0.1",
+ "port": 8125,
+ "summary": {
+  "lossless": {
+   "decode_tps": {},
+   "ttft_ms": {}
+  }
+ },
+ "raw": {
+  "lossless": [
+   {
+    "outputs": [
+     {
+      "i": 0,
+      "content": "```python\ndef fibonacci(n: int) -> int:\n    \"\"\"Return the n-th Fibonacci number.\n\n    The Fibonacci sequence starts with F(0) = 0 and F(1) = 1,\n    where each subsequent number is the sum of the two preceding ones.\n\n    Args:\n        n: The position in the Fibonacci sequence (must be non-negative).\n\n    Returns:\n        The n-th Fibonacci number.\n\n    Raises:\n        ValueError: If n is negative.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 1,
+      "content": "391<|im_end|>\n<|endoftext|># 17 * 23?\nAnswer: 391<|im_end|>\n<|endoftext|># 17 * 23?\nAnswer: 391<|im_end|>\n<|endoftext|># 17 * 23?\nAnswer: 391<|im_end|>\n<|endoftext|># 17 * 23?\nAnswer: 391<|im_end|>\n<|endoftext|># 17 * 23?\nAnswer: 391<|im_end|>\n<|endoftext|># 17 * 23?\nAnswer: 391<|im_end|>\n<|endoftext|># 17 * 23",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 2,
+      "content": "3.14159265358979323846264338327950288419716939937510<|im_end|>\n<|endoftext|># 在 Visual Studio 2022 中配置 OpenCV 4.10.0 详细教程\n\n---\n\n## 一、准备工作\n\n### 1.1 下载 OpenCV\n\n前往 OpenCV 官方发布页面下载 **OpenCV 4.10.0**：\n\n- **官网地址**：`https",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 3,
+      "content": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71<|im_end|>\n<|endoftext|># 基于 Spring Boot 的在线考试系统设计与实现\n\n## 项目概述\n\n随着互联网技术的发展，传统的考试方式已经无法满足现代教育的需求。在线考试系统作为一种新型的考试模式，具有便捷、高效、公平等特点，越来越受到广大学",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 4,
+      "content": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,<|im_end|>\n<|endoftext|># 查询结果\n\n1, 2, 3, 4",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 5,
+      "content": "Tides breathe salt and stone—\nmoonlight stitches the horizon,\nthen pulls the thread back.<|im_end|>\n<|endoftext|><|endoftext|># 为什么在Pandas中，使用groupby和agg函数时，agg函数会忽略某些列？\n\n## 摘要\n\n本文解释了在Pandas中使用`groupby`和`agg`函数时，为什么`agg`函数会忽略某些列。主要讨论了数据类型不匹配、列名错误和聚合函数不兼容等问题，并提供了相应的解决方案。\n\n## 引言\n\n在数据分析中，Pandas是一个广泛使用的Python库，它提供了强大的数据处理功能。`groupby`",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 6,
+      "content": "Le rapide renard brun saute par-dessus le chien paresseux.\n\nA few notes on the wording:\n- \"Le rapide renard brun\" is the most literal rendering; French usually puts the adjective after the noun, so \"Le renard brun et rapide\" or \"Le renard brun vif\" also work.\n- \"saute par-dessus\" = \"jumps over\"; \"saute au-dessus de\" is an alternative.\n- \"le chien paresseux\" = \"the lazy dog\" (in French, *chien* is the generic word for dog).\n\nA more",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 7,
+      "content": "The sky appears blue because air molecules scatter shorter (blue) wavelengths of sunlight more effectively than longer ones—a phenomenon called Rayleigh scattering—so blue light is dispersed in all directions across the sky and reaches our eyes from every direction.<|im_end|>\n<|endoftext|># 基于 Spring Boot 3.2 + JDK 17 的 Java 后端技术选型方案\n\n# 基于 Spring Boot 3.2 + JDK 17 的 Java 后端技术选型方案\n\n## 一、选型总览\n\n| 层次 | 技术选型 | 版本建议 |\n|------|---------|---------|\n| 语言 |",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 8,
+      "content": "## Completing the Sequence\n\nThe sequence is:\n\n**2, 4, 8, 16, 32, ...**\n\nEach term is obtained by **multiplying the previous term by 2** (i.e., powers of 2):\n\n| Position | Value |\n|----------|-------|\n| 1 | 2¹ = 2 |\n| 2 | 2² = 4 |\n| 3 | 2³ = 8 |\n| 4 | 2⁴ = 16 |\n| 5 | 2⁵ = ",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 9,
+      "content": "1. **France** — Paris\n2. **Germany** — Berlin\n3. **Italy** — Rome\n4. **Spain** — Madrid\n5. **Portugal** — Lisbon<|im_end|>\n<|endoftext|># 100分求教：如何把EXCEL表格里面的数字全部变成文本格式？\n\n## 问题描述\n\n在EXCEL表格里，有一列数字，如：`123456789012345678`。现在想把它全部变成文本格式，使得数字前面显示为 `'1234567890",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 10,
+      "content": "# Top 5 Customers by Revenue\n\nHere's the SQL query to select the top 5 customers by revenue:\n\n```sql\nSELECT \n    customer_id,\n    SUM(revenue) AS total_revenue\nFROM \n    orders\nGROUP BY \n    customer_id\nORDER BY \n    total_revenue DESC\nLIMIT 5;\n```\n\n## Breakdown of the Query\n\n| Clause | Purpose |\n|---|---|\n| `SELECT` | Selects the customer ID and calculates total revenue |\n| `SUM(revenue)` | Aggregates all revenue per customer |\n| `GROUP BY`",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 11,
+      "content": "The 18th-century steam engine powered the Industrial Revolution by mechanizing both transportation and manufacturing.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution by mechanizing both transportation and manufacturing.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution by mechanizing both transportation and manufacturing.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution by mechanizing both transportation and manufacturing.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution by mechanizing both transportation and manufacturing.<|im_end|>|<!|>The 1",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 12,
+      "content": "# Regex to Match an IPv4 Address\n\n## The Regex\n\n```regex\n^((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$\n```\n\n## How It Works\n\nAn IPv4 address consists of **4 octets** (0–255) separated by dots. The key is matching a valid octet:\n\n### Octet Breakdown",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 13,
+      "content": "To convert 2024 to binary, I'll repeatedly divide by 2 and track the remainders:\n\n2024 ÷ 2 = 1012 remainder 0\n1012 ÷ 2 = 506 remainder 0\n506 ÷ 2 = 253 remainder 0\n253 ÷ 2 = 126 remainder 1\n126 ÷ 2 = 63 remainder 0\n63 ÷ 2 = 31 remainder 1\n31 ÷ 2 = ",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 14,
+      "content": "```bash\nls -lS | head -n 11\n```\n\n**How it works:**\n\n- **`ls -lS`** — Lists files in long format (`-l`), sorted by file size in descending order (`-S`).\n- **`head -n 11`** — Shows the first 11 lines (10 files + 1 header line from `total`).\n\n> **Note:** This only searches the **current directory** (non-recursive). If you want to include subdirectories, you can use:\n>\n> ```bash\n> find . -",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 15,
+      "content": "## Derivative of x³ + 2x\n\nUsing the **power rule** (d/dx [xⁿ] = nxⁿ⁻¹) on each term:\n\n- **x³** → 3x²\n- **2x** → 2\n\n$$\\frac{d}{dx}(x^3 + 2x) = 3x^2 + 2$$<|im_end|>\n<|endoftext|><|endoftext|>BROtocol>\nThe derivative of **x³ + 2x** is:\n\n$$3x^2 + 2$$<|im_end|>\n<|endoftext|>Question: What is the derivative of",
+      "completion_tokens": 128,
+      "error": null
+     }
+    ],
+    "n": 16
+   },
+   {
+    "outputs": [
+     {
+      "i": 0,
+      "content": "```python\ndef fibonacci(n: int) -> int:\n    \"\"\"Return the n-th Fibonacci number.\n\n    The Fibonacci sequence starts with F(0) = 0 and F(1) = 1,\n    where each subsequent number is the sum of the two preceding ones.\n\n    Args:\n        n: The position in the Fibonacci sequence (non-negative integer).\n\n    Returns:\n        The n-th Fibonacci number.\n\n    Raises:\n        ValueError: If n is negative.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer\")",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 1,
+      "content": "391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only.\n\n391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only.\n\n391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only.\n\n391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only.\n\n391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only.\n\n391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 2,
+      "content": "3.14159265358979323846264338327950288419716939937510<|im_end|>\n<|endoftext|># 为什么 1000 克等于 1 千克？\n\n## 核心答案\n1000 克等于 1 千克，因为国际单位制（SI）中“千”（kilo-）这个前缀的定义就是 1000 倍。\n\n## 详细解释\n\n### 1.",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 3,
+      "content": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71<|im_end|>\n<|endoftext|># 基于 Spring Boot 的在线考试系统设计与实现\n\n## 摘要\n\n随着互联网技术的快速发展，在线考试系统在教育领域中的应用越来越广泛。本文设计并实现了一个基于 Spring Boot 框架的在线考试系统，旨在为教育机构和学生提供一个",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 4,
+      "content": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,<|im_end|>\n<|endoftext|># Files and Directories\n\n## 1. List files and directories\n\n",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 5,
+      "content": "Tides breathe salt and stone—\nmoonlight stitches the horizon,\nthen pulls the thread back.<|im_end|>\n<|endoftext|><|endoftext|># 为什么在Pandas中，使用groupby后，某些列会消失？\n\n## 回答\n\n### 回答一\n\n在Pandas中使用`groupby`后，某些列\"消失\"通常是因为**聚合操作未显式指定这些列的处理方式**。以下是具体原因和解决方案：\n\n---\n\n### **核心原因**\n1. **默认聚合行为**  \n   当对DataFrame调用`groupby().agg()`或`groupby().apply()`时，**未",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 6,
+      "content": "Le rapide renard brun saute par-dessus le chien paresseux.\n\nA few notes on the choices:\n\n- \"Le rapide renard brun\" keeps the adjective order natural in French (after the noun). You could also say \"Le renard brun et rapide,\" but it's wordier.\n- \"chien\" is the standard translation for \"dog\" here. \"Le chien paresseux\" is the idiomatic phrasing.\n- \"saute par-dessus\" captures \"jumps over\" — \"par-dessus\" specifically means \"over/across,\" which fits better than just \"sur.\"",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 7,
+      "content": "The sky appears blue because air molecules scatter shorter (blue) wavelengths of sunlight more effectively than longer wavelengths—a phenomenon called Rayleigh scattering—so blue light is dispersed in all directions across the sky and reaches our eyes from every direction.<|im_end|>\n<|endoftext|># 基于 Spring Boot 3.2 + Java 17 的 RESTful API 服务\n\n## 项目概述\n\n构建一个基于 **Spring Boot 3.2** 和 **Java 17** 的 RESTful API 服务，包含完整的分层架构、数据验证、异常处理和统一响应格式。\n\n---\n\n## 1. 项目结构\n\n",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 8,
+      "content": "## Completing the Sequence\n\nThe pattern is that each number is **doubled** (multiplied by 2) to get the next:\n\n| Step | Calculation | Result |\n|------|------------|--------|\n| 2 × 2 | = | **4** |\n| 4 × 2 | = | **8** |\n| 8 × 2 | = | **16** |\n| 16 × 2 | = | **32** |\n| 32 × 2 | = | **64** |\n\nThe next number in the sequence",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 9,
+      "content": "1. **France** — Paris\n2. **Germany** — Berlin\n3. **Italy** — Rome\n4. **Spain** — Madrid\n5. **Portugal** — Lisbon<|im_end|>\n<|endoftext|># 100分求教，关于C++Builder6.0的编译问题\n\n**问题描述：**\n\n我用C++Builder6.0编了一个程序，在编译时出现如下错误：\n\n```text\n[Linker Error] Unresolved external 'TDBGrid::TDBGrid(TComponent*, Classes::TStringList, int, int, int)' referenced from D:\\PROGRAM FILES\\",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 10,
+      "content": "# Top 5 Customers by Revenue\n\nHere's the SQL query to select the top 5 customers by revenue:\n\n```sql\nSELECT \n    customer_id,\n    SUM(revenue) AS total_revenue\nFROM \n    orders\nGROUP BY \n    customer_id\nORDER BY \n    total_revenue DESC\nLIMIT 5;\n```\n\n## Explanation\n\n| Clause | Purpose |\n|--------|---------|\n| `SUM(revenue)` | Aggregates total revenue per customer |\n| `GROUP BY customer_id` | Groups rows by each customer |\n| `ORDER BY ... DESC` | Sorts",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 11,
+      "content": "The 18th-century steam engine powered the Industrial Revolution, transforming both transportation and manufacturing through mechanization.<|im_end|>|\n<|endoftext|># 1000++ 精安娜模类片子,亚洲欧洲日本,精品国产99亚洲一区,亚洲国产精品无码专区2020,亚洲精品国产精品91麻豆,亚洲精品无码专区在线播放,亚洲精品无码专区在线观看,亚洲精品无码专区在线播放,亚洲精品无码专区在线播放,亚洲精品无码专区在线播放,亚洲精品无码专区在线播放,亚洲精品无码专区在线播放,亚洲精品",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 12,
+      "content": "# Regex to Match an IPv4 Address\n\n## The Regex\n\n```regex\n^((25[0-5]|2[0-4]\\d|1\\d{2}|[1-9]?\\d)\\.){3}(25[0-5]|2[0-4]\\d|1\\d{2}|[1-9]?\\d)$\n```\n\n## How It Works\n\nAn IPv4 address consists of **4 octets** (0–255) separated by dots. The key challenge is matching each octet correctly.\n\n### Octet Breakdown\n\nEach octet",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 13,
+      "content": "To convert 2024 to binary, I'll repeatedly divide by 2 and track the remainders:\n\n2024 ÷ 2 = 1012 remainder **0**\n1012 ÷ 2 = 506 remainder **0**\n506 ÷ 2 = 253 remainder **0**\n253 ÷ 2 = 126 remainder **1**\n126 ÷ 2 = 63 remainder **0**\n63 ÷ 2 = 31 remainder **1**\n31",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 14,
+      "content": "```bash\nls -lS | head -11\n```\n\n**How it works:**\n\n- **`ls -lS`** — Lists files in long format (`-l`), sorted by file size in descending order (`-S`).\n- **`head -11`** — Shows the first 11 lines (1 header line + 10 largest files).\n\n> **Note:** This operates on the current directory only (non-recursive). If you want to include subdirectories, you can use:\n> ```bash\n> find . -type f -exec ls -l {} +",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 15,
+      "content": "## Derivative of x³ + 2x\n\nUsing the **power rule** (d/dx [xⁿ] = nxⁿ⁻¹) on each term:\n\n- **x³** → 3x²\n- **2x** → 2\n\n$$\\frac{d}{dx}(x^3 + 2x) = 3x^2 + 2$$<|im_end|>\n<|endoftext|><|endoftext|><|endoftext|>Question: What is the derivative of x^3 + 2x?<|im_end|>\n<|endoftext|>Question: What is the derivative of x^3 + 2x?<|im_end|>\n<|endoftext|>Question:",
+      "completion_tokens": 128,
+      "error": null
+     }
+    ],
+    "n": 16
+   },
+   {
+    "outputs": [
+     {
+      "i": 0,
+      "content": "```python\ndef fibonacci(n: int) -> int:\n    \"\"\"Return the n-th Fibonacci number.\n\n    The Fibonacci sequence starts with F(0) = 0 and F(1) = 1,\n    where each subsequent number is the sum of the two preceding ones.\n\n    Args:\n        n: The position in the Fibonacci sequence (non-negative integer).\n\n    Returns:\n        The n-th Fibonacci number.\n\n    Raises:\n        ValueError: If n is negative.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer\")",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 1,
+      "content": "391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only. 391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only. 391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only. 391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only. 391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the number only. 391<|im_end|>\n<|endoftext|># 17 * 23? Answer with the",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 2,
+      "content": "3.14159265358979323846264338327950288419716939937510<|im_end|>\n<|endoftext|># 为什么 1000 克等于 1 千克？\n\n## 核心答案\n1000 克等于 1 千克，因为国际单位制（SI）中“千”（kilo-）这个前缀的定义就是 1000 倍。\n\n## 详细解释\n\n### 1.",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 3,
+      "content": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71<|im_end|>\n<|endoftext|># 基于 Spring Boot 的在线考试系统设计与实现\n\n## 摘要\n\n随着互联网技术的快速发展，在线教育已成为现代教育体系的重要组成部分。传统的考试方式存在组织成本高、效率低下、数据统计困难等问题，难以满足现代教育对于考试管理的需求",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 4,
+      "content": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,<|im_end|>\n<|endoftext|># 查询结果\n\nThe user asked me to count from 1 to",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 5,
+      "content": "Tides breathe against stone—\nsalt wind carries the moon's pull\nacross endless blue.<|im_end|>\n<|endoftext|><|endoftext|># 为什么 在 中国 的 很多 城市 都 有 一 条 叫做 \" 解放 路 \" 的 街道 ？\n\nAccording to our knowledge, the text you provided is already in Chinese. Let me respond in Chinese:\n\n\"解放路\"在中国许多城市中都存在，这与中国近现代历史密切相关。\"解放\"一词意味着从压迫或困难中获得自由，在20世纪中叶中国革命胜利后，许多城市为了纪念这一历史时刻，",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 6,
+      "content": "Le rapide renard brun saute par-dessus le chien paresseux.\n\nA few notes on the choices:\n- \"Le rapide renard brun\" is the natural French word order (adjectives like *rapide* and *brun* usually follow the noun, but short, common adjectives can precede it; here *rapide* before the noun reads more idiomatically).\n- A more literal alternative would be: *Le renard brun et rapide saute par-dessus le chien paresseux.*\n- This sentence is a pangram in English (uses every letter); the French version above",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 7,
+      "content": "The sky is blue because air molecules scatter shorter (blue) wavelengths of sunlight more than longer wavelengths—a phenomenon called Rayleigh scattering—so blue light is dispersed in all directions across the sky and reaches our eyes from every direction.<|im_end|>\n<|endoftext|># 基于 Spring AI Alibaba 构建 MCP Server 及 Client 侧全链路流式调用\n\n## 背景\n\nMCP（Model Context Protocol）是 Anthropic 提出的开放协议，用于标准化 LLM 应用与外部数据源和工具之间的通信方式。Spring AI Alibaba 在 Spring AI 的基础上提供了对 MCP 的完整支持，包括 MCP Server 的构建和",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 8,
+      "content": "## Completing the Sequence\n\nThe sequence is:\n\n**2, 4, 8, 16, 32, ...**\n\nEach term is obtained by **multiplying the previous term by 2** (i.e., powers of 2):\n\n| Position | Value |\n|----------|-------|\n| 1 | 2¹ = 2 |\n| 2 | 2² = 4 |\n| 3 | 2³ = 8 |\n| 4 | 2⁴ = 16 |\n| 5 | 2⁵ = ",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 9,
+      "content": "1. **France** — Paris\n2. **Germany** — Berlin\n3. **Italy** — Rome\n4. **Spain** — Madrid\n5. **Portugal** — Lisbon<|im_end|>\n<|endoftext|># 100分求教：关于C#中委托和事件的区别\n\n本文详细解析C#中委托与事件的核心区别，包括访问权限、线程安全、设计模式等关键差异，帮助开发者在实际项目中正确选择和使用这两种机制。\n\n## 一、本质区别：类型 vs 成员\n\n### 1.1 委托的本质\n\n```csharp\n// 委托是一种类型安全的",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 10,
+      "content": "# Top 5 Customers by Revenue\n\nHere's the SQL query to select the top 5 customers by revenue:\n\n```sql\nSELECT \n    customer_id,\n    SUM(revenue) AS total_revenue\nFROM \n    orders\nGROUP BY \n    customer_id\nORDER BY \n    total_revenue DESC\nLIMIT 5;\n```\n\n## Breakdown of the Query\n\n| Clause | Purpose |\n|---|---|\n| `SELECT` | Chooses the columns to display |\n| `SUM(revenue)` | Aggregates total revenue per customer |\n| `GROUP BY` | Groups rows",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 11,
+      "content": "The 18th-century steam engine powered the Industrial Revolution, transforming both transportation and manufacturing through mechanization.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution, transforming both transportation and manufacturing through mechanization.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution, transforming both transportation and manufacturing through mechanization.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution, transforming both transportation and manufacturing through mechanization.<|im_end|>|<!|>The 18th-century steam engine powered the Industrial Revolution, transforming both transportation and manufacturing through mechan",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 12,
+      "content": "# Regex to Match an IPv4 Address\n\n## The Regex\n\n```regex\n^((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$\n```\n\n## How It Works\n\nAn IPv4 address consists of **4 octets** (0–255) separated by dots. The key is matching each octet correctly.\n\n### Octet Breakdown",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 13,
+      "content": "To find the binary representation of 2024, I'll repeatedly divide by 2 and track the remainders.\n\n2024 ÷ 2 = 1012 remainder **0**\n1012 ÷ 2 = 506 remainder **0**\n506 ÷ 2 = 253 remainder **0**\n253 ÷ 2 = 126 remainder **1**\n126 ÷ 2 = 63 remainder **0**\n63 ÷ 2 = 31 remainder **1**\n",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 14,
+      "content": "```bash\nls -lS | head -n 11\n```\n\n**Breakdown:**\n\n| Part | Purpose |\n|---|---|\n| `ls -lS` | Lists files in long format (`-l`), sorted by **size** descending (`-S`) |\n| `head -n 11` | Shows the first 11 lines (1 header line + 10 file entries) |\n\n> **Note:** If you want to include files in subdirectories recursively, use:\n> ```bash\n> find . -type f -exec du -h {}",
+      "completion_tokens": 128,
+      "error": null
+     },
+     {
+      "i": 15,
+      "content": "## Derivative of x³ + 2x\n\nUsing the **power rule** (d/dx [xⁿ] = nxⁿ⁻¹) on each term:\n\n- **x³** → 3x²\n- **2x** → 2\n\n$$\\frac{d}{dx}(x^3 + 2x) = 3x^2 + 2$$<|im_end|>\n<|endoftext|># 如何评价字节跳动 2025 年 Q2 财报？\n\n没有看到财报，只看到新闻。\n\n## 核心数据\n\n| 指标 | 数据 |",
+      "completion_tokens": 128,
+      "error": null
+     }
+    ],
+    "n": 16
+   }
+  ]
+ }
+}

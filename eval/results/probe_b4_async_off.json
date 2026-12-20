@@ -1,0 +1,775 @@
+{
+ "ts": "2026-12-20 04:31:04",
+ "host": "127.0.0.1",
+ "port": 8125,
+ "summary": {
+  "digits_c1": {
+   "decode_tps": {
+    "n": 3,
+    "median": 212.85,
+    "mean": 204.19,
+    "p10": 181.86,
+    "p90": 217.86,
+    "min": 181.86,
+    "max": 217.86
+   },
+   "ttft_ms": {
+    "n": 3,
+    "median": 46.4,
+    "mean": 47.3,
+    "p10": 30.1,
+    "p90": 65.4,
+    "min": 30.1,
+    "max": 65.4
+   }
+  },
+  "digits2_c1": {
+   "decode_tps": {
+    "n": 3,
+    "median": 349.82,
+    "mean": 350.057,
+    "p10": 349.82,
+    "p90": 350.53,
+    "min": 349.82,
+    "max": 350.53
+   },
+   "ttft_ms": {
+    "n": 3,
+    "median": 26.7,
+    "mean": 27.3,
+    "p10": 26.2,
+    "p90": 29.0,
+    "min": 26.2,
+    "max": 29.0
+   }
+  },
+  "code_c1": {
+   "decode_tps": {
+    "n": 3,
+    "median": 298.13,
+    "mean": 293.733,
+    "p10": 279.81,
+    "p90": 303.26,
+    "min": 279.81,
+    "max": 303.26
+   },
+   "ttft_ms": {
+    "n": 3,
+    "median": 28.3,
+    "mean": 37.867,
+    "p10": 25.6,
+    "p90": 59.7,
+    "min": 25.6,
+    "max": 59.7
+   }
+  },
+  "prose_c1": {
+   "decode_tps": {
+    "n": 3,
+    "median": 191.19,
+    "mean": 190.767,
+    "p10": 183.47,
+    "p90": 197.64,
+    "min": 183.47,
+    "max": 197.64
+   },
+   "ttft_ms": {
+    "n": 3,
+    "median": 25.5,
+    "mean": 25.533,
+    "p10": 25.3,
+    "p90": 25.8,
+    "min": 25.3,
+    "max": 25.8
+   }
+  },
+  "digits_c8": {
+   "agg_tps": {
+    "n": 3,
+    "median": 1104.9,
+    "mean": 1092.267,
+    "p10": 1062.7,
+    "p90": 1109.2,
+    "min": 1062.7,
+    "max": 1109.2
+   }
+  },
+  "digits2_c8": {
+   "agg_tps": {
+    "n": 3,
+    "median": 1771.1,
+    "mean": 1743.967,
+    "p10": 1682.2,
+    "p90": 1778.6,
+    "min": 1682.2,
+    "max": 1778.6
+   }
+  },
+  "code_c8": {
+   "agg_tps": {
+    "n": 3,
+    "median": 1250.0,
+    "mean": 1255.8,
+    "p10": 1241.2,
+    "p90": 1276.2,
+    "min": 1241.2,
+    "max": 1276.2
+   }
+  },
+  "prefill_5000": {
+   "ttft_ms": {
+    "n": 3,
+    "median": 308.2,
+    "mean": 309.567,
+    "p10": 306.2,
+    "p90": 314.3,
+    "min": 306.2,
+    "max": 314.3
+   },
+   "prefill_tps": {
+    "n": 3,
+    "median": 16275.1,
+    "mean": 16199.4,
+    "p10": 15956.8,
+    "p90": 16366.3,
+    "min": 15956.8,
+    "max": 16366.3
+   },
+   "prompt_tokens": 5015
+  },
+  "niah8k": {
+   "decode_tps": {
+    "n": 3,
+    "median": 286.76,
+    "mean": 286.417,
+    "p10": 285.5,
+    "p90": 286.99,
+    "min": 285.5,
+    "max": 286.99
+   },
+   "ttft_ms": {
+    "n": 3,
+    "median": 31.5,
+    "mean": 201.433,
+    "p10": 29.5,
+    "p90": 543.3,
+    "min": 29.5,
+    "max": 543.3
+   }
+  }
+ },
+ "raw": {
+  "digits_c1": [
+   {
+    "prompt_tokens": 62,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 65.4,
+    "latency_s": 1.468,
+    "n_chunks": 111,
+    "n_out_used": 256,
+    "decode_tps": 181.86,
+    "itl_med_ms": 12.69,
+    "itl_p90_ms": 13.17,
+    "out_tps_e2e": 174.43,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 62,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 46.4,
+    "latency_s": 1.244,
+    "n_chunks": 106,
+    "n_out_used": 256,
+    "decode_tps": 212.85,
+    "itl_med_ms": 11.01,
+    "itl_p90_ms": 12.54,
+    "out_tps_e2e": 205.71,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 62,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 30.1,
+    "latency_s": 1.201,
+    "n_chunks": 109,
+    "n_out_used": 256,
+    "decode_tps": 217.86,
+    "itl_med_ms": 10.77,
+    "itl_p90_ms": 11.13,
+    "out_tps_e2e": 213.22,
+    "spec": null
+   }
+  ],
+  "digits2_c1": [
+   {
+    "prompt_tokens": 57,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 29.0,
+    "latency_s": 0.758,
+    "n_chunks": 65,
+    "n_out_used": 256,
+    "decode_tps": 349.82,
+    "itl_med_ms": 11.38,
+    "itl_p90_ms": 11.53,
+    "out_tps_e2e": 337.77,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 57,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 26.7,
+    "latency_s": 0.756,
+    "n_chunks": 65,
+    "n_out_used": 256,
+    "decode_tps": 349.82,
+    "itl_med_ms": 11.36,
+    "itl_p90_ms": 11.58,
+    "out_tps_e2e": 338.8,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 57,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 26.2,
+    "latency_s": 0.754,
+    "n_chunks": 65,
+    "n_out_used": 256,
+    "decode_tps": 350.53,
+    "itl_med_ms": 11.39,
+    "itl_p90_ms": 11.57,
+    "out_tps_e2e": 339.67,
+    "spec": null
+   }
+  ],
+  "code_c1": [
+   {
+    "prompt_tokens": 43,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 28.3,
+    "latency_s": 0.94,
+    "n_chunks": 75,
+    "n_out_used": 256,
+    "decode_tps": 279.81,
+    "itl_med_ms": 12.5,
+    "itl_p90_ms": 13.0,
+    "out_tps_e2e": 272.44,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 43,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 59.7,
+    "latency_s": 0.915,
+    "n_chunks": 77,
+    "n_out_used": 256,
+    "decode_tps": 298.13,
+    "itl_med_ms": 11.25,
+    "itl_p90_ms": 11.47,
+    "out_tps_e2e": 279.77,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 43,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 25.6,
+    "latency_s": 0.866,
+    "n_chunks": 76,
+    "n_out_used": 256,
+    "decode_tps": 303.26,
+    "itl_med_ms": 11.22,
+    "itl_p90_ms": 11.42,
+    "out_tps_e2e": 295.45,
+    "spec": null
+   }
+  ],
+  "prose_c1": [
+   {
+    "prompt_tokens": 42,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 25.3,
+    "latency_s": 1.415,
+    "n_chunks": 126,
+    "n_out_used": 256,
+    "decode_tps": 183.47,
+    "itl_med_ms": 11.1,
+    "itl_p90_ms": 11.36,
+    "out_tps_e2e": 180.9,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 42,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 25.5,
+    "latency_s": 1.316,
+    "n_chunks": 117,
+    "n_out_used": 256,
+    "decode_tps": 197.64,
+    "itl_med_ms": 11.08,
+    "itl_p90_ms": 11.35,
+    "out_tps_e2e": 194.56,
+    "spec": null
+   },
+   {
+    "prompt_tokens": 42,
+    "completion_tokens": 256,
+    "reasoning_tokens": 0,
+    "finish": "length",
+    "ttft_ms": 25.8,
+    "latency_s": 1.36,
+    "n_chunks": 121,
+    "n_out_used": 256,
+    "decode_tps": 191.19,
+    "itl_med_ms": 11.09,
+    "itl_p90_ms": 11.33,
+    "out_tps_e2e": 188.3,
+    "spec": null
+   }
+  ],
+  "digits_c8": [
+   {
+    "wall_s": 1.854,
+    "agg_tps": 1104.9,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 144.48,
+      "ttft_ms": 32.2
+     },
+     {
+      "decode_tps": 155.53,
+      "ttft_ms": 138.8
+     },
+     {
+      "decode_tps": 151.27,
+      "ttft_ms": 137.0
+     },
+     {
+      "decode_tps": 162.15,
+      "ttft_ms": 135.6
+     },
+     {
+      "decode_tps": 149.33,
+      "ttft_ms": 135.9
+     },
+     {
+      "decode_tps": 153.77,
+      "ttft_ms": 134.9
+     },
+     {
+      "decode_tps": 153.76,
+      "ttft_ms": 134.1
+     },
+     {
+      "decode_tps": 153.79,
+      "ttft_ms": 130.7
+     }
+    ]
+   },
+   {
+    "wall_s": 1.927,
+    "agg_tps": 1062.7,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 139.65,
+      "ttft_ms": 99.1
+     },
+     {
+      "decode_tps": 157.58,
+      "ttft_ms": 191.6
+     },
+     {
+      "decode_tps": 151.73,
+      "ttft_ms": 97.7
+     },
+     {
+      "decode_tps": 157.58,
+      "ttft_ms": 190.5
+     },
+     {
+      "decode_tps": 156.07,
+      "ttft_ms": 189.0
+     },
+     {
+      "decode_tps": 159.16,
+      "ttft_ms": 189.5
+     },
+     {
+      "decode_tps": 156.19,
+      "ttft_ms": 187.6
+     },
+     {
+      "decode_tps": 156.08,
+      "ttft_ms": 186.4
+     }
+    ]
+   },
+   {
+    "wall_s": 1.846,
+    "agg_tps": 1109.2,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 148.93,
+      "ttft_ms": 95.4
+     },
+     {
+      "decode_tps": 155.15,
+      "ttft_ms": 189.0
+     },
+     {
+      "decode_tps": 147.81,
+      "ttft_ms": 93.9
+     },
+     {
+      "decode_tps": 160.48,
+      "ttft_ms": 188.3
+     },
+     {
+      "decode_tps": 154.11,
+      "ttft_ms": 185.6
+     },
+     {
+      "decode_tps": 154.13,
+      "ttft_ms": 185.8
+     },
+     {
+      "decode_tps": 160.29,
+      "ttft_ms": 182.9
+     },
+     {
+      "decode_tps": 155.23,
+      "ttft_ms": 181.4
+     }
+    ]
+   }
+  ],
+  "digits2_c8": [
+   {
+    "wall_s": 1.156,
+    "agg_tps": 1771.1,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 252.72,
+      "ttft_ms": 140.8
+     },
+     {
+      "decode_tps": 231.79,
+      "ttft_ms": 33.5
+     },
+     {
+      "decode_tps": 252.3,
+      "ttft_ms": 138.6
+     },
+     {
+      "decode_tps": 252.0,
+      "ttft_ms": 138.7
+     },
+     {
+      "decode_tps": 252.07,
+      "ttft_ms": 137.6
+     },
+     {
+      "decode_tps": 251.48,
+      "ttft_ms": 135.3
+     },
+     {
+      "decode_tps": 251.77,
+      "ttft_ms": 135.1
+     },
+     {
+      "decode_tps": 252.47,
+      "ttft_ms": 134.2
+     }
+    ]
+   },
+   {
+    "wall_s": 1.217,
+    "agg_tps": 1682.2,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 230.86,
+      "ttft_ms": 94.7
+     },
+     {
+      "decode_tps": 230.74,
+      "ttft_ms": 94.3
+     },
+     {
+      "decode_tps": 248.58,
+      "ttft_ms": 187.9
+     },
+     {
+      "decode_tps": 248.35,
+      "ttft_ms": 186.6
+     },
+     {
+      "decode_tps": 249.17,
+      "ttft_ms": 186.3
+     },
+     {
+      "decode_tps": 249.09,
+      "ttft_ms": 184.3
+     },
+     {
+      "decode_tps": 248.75,
+      "ttft_ms": 183.9
+     },
+     {
+      "decode_tps": 248.56,
+      "ttft_ms": 182.8
+     }
+    ]
+   },
+   {
+    "wall_s": 1.151,
+    "agg_tps": 1778.6,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 232.63,
+      "ttft_ms": 35.0
+     },
+     {
+      "decode_tps": 251.6,
+      "ttft_ms": 133.9
+     },
+     {
+      "decode_tps": 252.15,
+      "ttft_ms": 132.8
+     },
+     {
+      "decode_tps": 251.54,
+      "ttft_ms": 131.7
+     },
+     {
+      "decode_tps": 251.88,
+      "ttft_ms": 131.3
+     },
+     {
+      "decode_tps": 251.09,
+      "ttft_ms": 130.0
+     },
+     {
+      "decode_tps": 252.21,
+      "ttft_ms": 129.1
+     },
+     {
+      "decode_tps": 251.45,
+      "ttft_ms": 128.1
+     }
+    ]
+   }
+  ],
+  "code_c8": [
+   {
+    "wall_s": 1.638,
+    "agg_tps": 1250.0,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 183.15,
+      "ttft_ms": 38.5
+     },
+     {
+      "decode_tps": 186.43,
+      "ttft_ms": 134.4
+     },
+     {
+      "decode_tps": 178.28,
+      "ttft_ms": 134.9
+     },
+     {
+      "decode_tps": 176.44,
+      "ttft_ms": 132.7
+     },
+     {
+      "decode_tps": 188.96,
+      "ttft_ms": 132.8
+     },
+     {
+      "decode_tps": 169.92,
+      "ttft_ms": 131.6
+     },
+     {
+      "decode_tps": 182.02,
+      "ttft_ms": 129.3
+     },
+     {
+      "decode_tps": 181.96,
+      "ttft_ms": 128.4
+     }
+    ]
+   },
+   {
+    "wall_s": 1.65,
+    "agg_tps": 1241.2,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 160.61,
+      "ttft_ms": 34.6
+     },
+     {
+      "decode_tps": 170.81,
+      "ttft_ms": 129.9
+     },
+     {
+      "decode_tps": 174.99,
+      "ttft_ms": 130.1
+     },
+     {
+      "decode_tps": 172.76,
+      "ttft_ms": 128.8
+     },
+     {
+      "decode_tps": 182.04,
+      "ttft_ms": 126.7
+     },
+     {
+      "decode_tps": 168.16,
+      "ttft_ms": 126.3
+     },
+     {
+      "decode_tps": 174.99,
+      "ttft_ms": 125.8
+     },
+     {
+      "decode_tps": 172.88,
+      "ttft_ms": 124.0
+     }
+    ]
+   },
+   {
+    "wall_s": 1.605,
+    "agg_tps": 1276.2,
+    "total_tokens": 2048,
+    "per_req": [
+     {
+      "decode_tps": 182.65,
+      "ttft_ms": 207.0
+     },
+     {
+      "decode_tps": 182.89,
+      "ttft_ms": 207.6
+     },
+     {
+      "decode_tps": 175.59,
+      "ttft_ms": 50.2
+     },
+     {
+      "decode_tps": 186.52,
+      "ttft_ms": 205.1
+     },
+     {
+      "decode_tps": 186.51,
+      "ttft_ms": 203.9
+     },
+     {
+      "decode_tps": 188.87,
+      "ttft_ms": 202.6
+     },
+     {
+      "decode_tps": 184.52,
+      "ttft_ms": 202.6
+     },
+     {
+      "decode_tps": 184.44,
+      "ttft_ms": 199.2
+     }
+    ]
+   }
+  ],
+  "prefill_5000": [
+   {
+    "prompt_tokens": 5015,
+    "local_tokens": 4992,
+    "ttft_ms": 314.3,
+    "prefill_tps": 15956.8,
+    "completion_tokens": 24,
+    "latency_s": 0.406,
+    "decode_tps": 76.33
+   },
+   {
+    "prompt_tokens": 5016,
+    "local_tokens": 4993,
+    "ttft_ms": 308.2,
+    "prefill_tps": 16275.1,
+    "completion_tokens": 32,
+    "latency_s": 0.48,
+    "decode_tps": 81.72
+   },
+   {
+    "prompt_tokens": 5012,
+    "local_tokens": 4989,
+    "ttft_ms": 306.2,
+    "prefill_tps": 16366.3,
+    "completion_tokens": 32,
+    "latency_s": 0.445,
+    "decode_tps": 79.32
+   }
+  ],
+  "niah8k": [
+   {
+    "prompt_tokens": 8231,
+    "ttft_ms": 543.3,
+    "prefill_tps": 15149.3,
+    "completion_tokens": 24,
+    "n_chunks": 8,
+    "latency_s": 0.623,
+    "decode_tps": 286.99,
+    "chunk_tps": 87.35,
+    "spec": null,
+    "content_head": "The special magic number for watery-walk mentioned in the text is **2166941**."
+   },
+   {
+    "prompt_tokens": 8231,
+    "ttft_ms": 31.5,
+    "prefill_tps": 260914.0,
+    "completion_tokens": 24,
+    "n_chunks": 8,
+    "latency_s": 0.112,
+    "decode_tps": 286.76,
+    "chunk_tps": 87.27,
+    "spec": null,
+    "content_head": "The special magic number for watery-walk mentioned in the text is **2166941**."
+   },
+   {
+    "prompt_tokens": 8231,
+    "ttft_ms": 29.5,
+    "prefill_tps": 279456.8,
+    "completion_tokens": 24,
+    "n_chunks": 8,
+    "latency_s": 0.11,
+    "decode_tps": 285.5,
+    "chunk_tps": 86.89,
+    "spec": null,
+    "content_head": "The special magic number for watery-walk mentioned in the text is **2166941**."
+   }
+  ]
+ }
+}

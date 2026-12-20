@@ -1,0 +1,12 @@
+{
+ "ceval_cn": {
+  "suite": "ceval_cn",
+  "n": 171,
+  "pass": 109,
+  "pass_rate": 0.6374,
+  "n_valid": 171,
+  "errors": 0,
+  "avg_completion_tokens": 26.4,
+  "avg_reasoning_tokens": 0.0
+ }
+}

@@ -1,0 +1,4 @@
+# Batch 10: HiSparse host-resident sparse KV (QSA) via --attention-config.hisparse_config
+# Built on the b9_ms64 no-loss recipe. NOTE: HiSparseHostManager requires block-aligned lookups,
+# so --prefix-match-unit 64 conflicts (ValueError in kv_cache_utils.resolve_kv_cache_block_sizes); omit it.
+b10_hs64|MAXSEQS=64 GMEM=0.90 MOE_BACKEND=humming EXTRA_ARGS='--per-request-spec-decode-metrics summary --attention-config.hisparse_config {"auto_total_host_mem_gib":64}' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|digits_c1,code_c1,digits2_c1,prose_c1,digits_c8,digits2_c8,code_c8,prefill_5000,niah8k,warmttft_8000_4,agent_c16,decode_c16,agent_c32,decode_c32,agent_c64,decode_c64

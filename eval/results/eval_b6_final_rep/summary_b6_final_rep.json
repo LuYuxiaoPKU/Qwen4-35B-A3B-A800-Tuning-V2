@@ -1,0 +1,42 @@
+{
+ "aime25": {
+  "suite": "aime25",
+  "n": 30,
+  "pass": 21,
+  "pass_rate": 0.7,
+  "n_valid": 30,
+  "errors": 0,
+  "avg_completion_tokens": 3798.0,
+  "avg_reasoning_tokens": 3312.1
+ },
+ "mmlupro": {
+  "suite": "mmlupro",
+  "n": 196,
+  "pass": 96,
+  "pass_rate": 0.4898,
+  "n_valid": 196,
+  "errors": 0,
+  "avg_completion_tokens": 38.3,
+  "avg_reasoning_tokens": 0.0
+ },
+ "humaneval": {
+  "suite": "humaneval",
+  "n": 164,
+  "pass": 156,
+  "pass_rate": 0.9512,
+  "n_valid": 164,
+  "errors": 0,
+  "avg_completion_tokens": 275.8,
+  "avg_reasoning_tokens": 0.0
+ },
+ "humanevalplus": {
+  "suite": "humanevalplus",
+  "n": 164,
+  "pass": 146,
+  "pass_rate": 0.8902,
+  "n_valid": 164,
+  "errors": 0,
+  "avg_completion_tokens": 269.0,
+  "avg_reasoning_tokens": 0.0
+ }
+}

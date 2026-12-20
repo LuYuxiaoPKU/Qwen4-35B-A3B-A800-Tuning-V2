@@ -1,0 +1,10 @@
+{
+ "suite": "bfcl",
+ "n": 100,
+ "pass": 91,
+ "pass_rate": 0.91,
+ "n_valid": 100,
+ "errors": 0,
+ "avg_completion_tokens": 82.0,
+ "avg_reasoning_tokens": 27.9
+}

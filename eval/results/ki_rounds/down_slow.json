@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "batch": "b01",
+    "proj": "down_silu",
+    "stage": "slow",
+    "visit_file": "visits/visits_down_slow.txt",
+    "reps": 7,
+    "warmup": 2,
+    "base": "base",
+    "cands": "dn_w2",
+    "returncode": 0
+  },
+  "summary": {
+    "visits": 12,
+    "measured": 12,
+    "total_ms": 1403.0,
+    "preempt_frac": 0.0
+  },
+  "noise": null,
+  "unstable": [
+    {
+      "visit": 1,
+      "proj": "down_silu",
+      "drift_p10": 0.0219
+    }
+  ],
+  "agg": {
+    "dn_w2": {
+      "proj": "down_silu",
+      "n": 12,
+      "n_stable": 11,
+      "n_diff": 0,
+      "exact_all": true,
+      "median_ratio": 1.007,
+      "median_ratio_p10": 1.0062,
+      "median_us": 8.19,
+      "n_wins": 0,
+      "n_robust_wins": 0,
+      "sign_frac": 0.2273,
+      "visits": [
+        {
+          "visit": 0,
+          "layer": 0,
+          "us": 6.45,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0039,
+          "ratio_p10": 1.0,
+          "win": false,
+          "robust_win": false,
+          "base_us": 6.425,
+          "base_lo": 6.4,
+          "base_hi": 6.81
+        },
+        {
+          "visit": 1,
+          "layer": 0,
+          "us": 6.96,
+          "exact": 1,
+          "stable": false,
+          "ratio": 1.0072,
+          "ratio_p10": 1.0222,
+          "win": false,
+          "robust_win": false,
+          "base_us": 6.91,
+          "base_lo": 6.76,
+          "base_hi": 7.42
+        },
+        {
+          "visit": 2,
+          "layer": 0,
+          "us": 6.66,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0,
+          "ratio_p10": 1.0,
+          "win": false,
+          "robust_win": false,
+          "base_us": 6.66,
+          "base_lo": 6.6,
+          "base_hi": 6.86
+        },
+        {
+          "visit": 3,
+          "layer": 0,
+          "us": 6.76,
+          "exact": 1,
+          "stable": true,
+          "ratio": 0.9927,
+          "ratio_p10": 1.0,
+          "win": false,
+          "robust_win": false,
+          "base_us": 6.81,
+          "base_lo": 6.76,
+          "base_hi": 7.01
+        },
+        {
+          "visit": 4,
+          "layer": 0,
+          "us": 7.17,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.007,
+          "ratio_p10": 1.0,
+          "win": false,
+          "robust_win": false,
+          "base_us": 7.12,
+          "base_lo": 7.07,
+          "base_hi": 7.78
+        },
+        {
+          "visit": 5,
+          "layer": 0,
+          "us": 7.27,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0,
+          "ratio_p10": 1.0,
+          "win": false,
+          "robust_win": false,
+          "base_us": 7.27,
+          "base_lo": 7.22,
+          "base_hi": 7.48
+        },
+        {
+          "visit": 6,
+          "layer": 0,
+          "us": 8.19,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0061,
+          "ratio_p10": 1.0062,
+          "win": false,
+          "robust_win": false,
+          "base_us": 8.14,
+          "base_lo": 8.09,
+          "base_hi": 8.4
+        },
+        {
+          "visit": 7,
+          "layer": 0,
+          "us": 8.29,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0091,
+          "ratio_p10": 1.0123,
+          "win": false,
+          "robust_win": false,
+          "base_us": 8.215,
+          "base_lo": 8.14,
+          "base_hi": 8.4
+        },
+        {
+          "visit": 8,
+          "layer": 0,
+          "us": 9.57,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0268,
+          "ratio_p10": 1.027,
+          "win": false,
+          "robust_win": false,
+          "base_us": 9.32,
+          "base_lo": 9.27,
+          "base_hi": 9.68
+        },
+        {
+          "visit": 9,
+          "layer": 0,
+          "us": 9.83,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0408,
+          "ratio_p10": 1.0491,
+          "win": false,
+          "robust_win": false,
+          "base_us": 9.445,
+          "base_lo": 9.37,
+          "base_hi": 10.39
+        },
+        {
+          "visit": 10,
+          "layer": 0,
+          "us": 10.8,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0599,
+          "ratio_p10": 1.0602,
+          "win": false,
+          "robust_win": false,
+          "base_us": 10.19,
+          "base_lo": 10.14,
+          "base_hi": 10.34
+        },
+        {
+          "visit": 11,
+          "layer": 0,
+          "us": 11.06,
+          "exact": 1,
+          "stable": true,
+          "ratio": 1.0409,
+          "ratio_p10": 1.0436,
+          "win": false,
+          "robust_win": false,
+          "base_us": 10.625,
+          "base_lo": 10.55,
+          "base_hi": 10.91
+        }
+      ]
+    }
+  }
+}

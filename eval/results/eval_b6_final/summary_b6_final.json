@@ -1,0 +1,110 @@
+{
+ "humaneval": {
+  "suite": "humaneval",
+  "n": 164,
+  "pass": 157,
+  "pass_rate": 0.9573,
+  "n_valid": 164,
+  "errors": 0,
+  "avg_completion_tokens": 282.4,
+  "avg_reasoning_tokens": 0.0
+ },
+ "humanevalplus": {
+  "suite": "humanevalplus",
+  "n": 164,
+  "pass": 148,
+  "pass_rate": 0.9024,
+  "n_valid": 164,
+  "errors": 0,
+  "avg_completion_tokens": 275.6,
+  "avg_reasoning_tokens": 0.0
+ },
+ "gsm8k": {
+  "suite": "gsm8k",
+  "n": 1319,
+  "pass": 1281,
+  "pass_rate": 0.9712,
+  "n_valid": 1319,
+  "errors": 0,
+  "avg_completion_tokens": 220.1,
+  "avg_reasoning_tokens": 62.4
+ },
+ "mmlupro": {
+  "suite": "mmlupro",
+  "n": 196,
+  "pass": 101,
+  "pass_rate": 0.5153,
+  "n_valid": 196,
+  "errors": 0,
+  "avg_completion_tokens": 39.4,
+  "avg_reasoning_tokens": 0.0
+ },
+ "aime25": {
+  "suite": "aime25",
+  "n": 30,
+  "pass": 17,
+  "pass_rate": 0.5667,
+  "n_valid": 30,
+  "errors": 0,
+  "avg_completion_tokens": 4282.2,
+  "avg_reasoning_tokens": 3935.2
+ },
+ "ifeval": {
+  "suite": "ifeval",
+  "n": 541,
+  "strict": 0.8059,
+  "loose": 0.8466,
+  "inst_rate_strict": 0.8609,
+  "inst_rate_loose": 0.8921
+ },
+ "ruler_niah1": {
+  "suite": "ruler_niah1",
+  "n": 50,
+  "pass": 50,
+  "pass_rate": 1.0,
+  "n_valid": 50,
+  "errors": 0,
+  "avg_completion_tokens": 24.9,
+  "avg_reasoning_tokens": 0.0
+ },
+ "ruler_mk1": {
+  "suite": "ruler_mk1",
+  "n": 50,
+  "pass": 50,
+  "pass_rate": 1.0,
+  "n_valid": 50,
+  "errors": 0,
+  "avg_completion_tokens": 26.3,
+  "avg_reasoning_tokens": 0.0
+ },
+ "ruler_vt": {
+  "suite": "ruler_vt",
+  "n": 50,
+  "pass": 50,
+  "pass_rate": 1.0,
+  "n_valid": 50,
+  "errors": 0,
+  "avg_completion_tokens": 69.7,
+  "avg_reasoning_tokens": 0.0
+ },
+ "bfcl": {
+  "suite": "bfcl",
+  "n": 100,
+  "pass": 92,
+  "pass_rate": 0.92,
+  "n_valid": 100,
+  "errors": 0,
+  "avg_completion_tokens": 73.3,
+  "avg_reasoning_tokens": 19.4
+ },
+ "ceval_cn": {
+  "suite": "ceval_cn",
+  "n": 171,
+  "pass": 116,
+  "pass_rate": 0.6784,
+  "n_valid": 171,
+  "errors": 0,
+  "avg_completion_tokens": 28.3,
+  "avg_reasoning_tokens": 0.0
+ }
+}

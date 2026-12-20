@@ -1,0 +1,10 @@
+{
+ "suite": "mmlupro",
+ "n": 196,
+ "pass": 103,
+ "pass_rate": 0.5255,
+ "n_valid": 196,
+ "errors": 0,
+ "avg_completion_tokens": 37.6,
+ "avg_reasoning_tokens": 0.0
+}

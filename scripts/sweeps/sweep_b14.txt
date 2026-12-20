@@ -1,0 +1,19 @@
+# Batch 14: 256K long-context TTFT headroom + first-follow-up hit + KV offloading (scheduler untouched)
+# base = b13_ms64_256k_gmem93: MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144
+# EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC nvfp4 draft head K=3 share
+# Each line changes one lever vs b14_ctl (control re-run, same day).
+b14_ctl|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_cold_252000,lc_warm_240000_12000_3
+# MNT=16384: 12.6K fresh tokens fit in one chunk instead of two at 256K
+b14_mnt16k|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 MNT=16384 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_cold_252000,lc_warm_240000_12000_3
+# MNT=16384 + indexer logits workspace 1024 MB at 256K
+b14_mnt16k_idx|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 MNT=16384 EXTRA_ENV='VLLM_SPARSE_INDEXER_MAX_LOGITS_MB=1024' EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_cold_252000,lc_warm_240000_12000_3
+# prefill CUDA graph up to 16384 tokens (needs MNT=16384; capture grid is capped at max_num_batched_tokens); compare vs b14_mnt16k
+b14_pcg16k|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 MNT=16384 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --compilation-config {"max_prefill_cudagraph_capture_tokens":16384}' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3
+# dense prefix checkpoints: first follow-up hit visibility
+b14_retnone|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --prefix-cache-retention-interval None' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3
+# mamba shared prefix checkpoint (b4 rejected at 8K; test 240K junction)
+b14_mspc|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --enable-mamba-shared-prefix-checkpoint' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3
+# no flashinfer autotune (E8) - only startup/first request effect
+b14_noautotune|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --no-enable-flashinfer-autotune' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3
+# KV offload to host memory 60 GiB (native OffloadingConnector): conc8 / conc4 two-wave test
+b14_kvoff60|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --kv-offloading-size 60' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8

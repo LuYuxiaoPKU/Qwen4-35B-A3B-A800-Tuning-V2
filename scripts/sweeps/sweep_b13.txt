@@ -1,0 +1,12 @@
+# Batch 13: 256K long-context batch (workload: ~256K-token inputs, ~95% prefix-cache hit)
+# All lines share the no-loss default recipe: MAXSEQS=64 GMEM=0.90 MOE_BACKEND=humming
+# --prefix-match-unit 64 --per-request-spec-decode-metrics summary + nvfp4 draft head K=3 share.
+# Scenarios (longctx_probe.py): lc_cold_252000 (cold 252K prompt), lc_warm_240000_12000_3
+# (240K shared prefix + 12K tail x3 follow-ups, hit ~95%), lc_conc_240000_12000_4 / _8
+# (4 or 8 concurrent follow-ups sharing the 240K prefix).
+# b13_ms64_256k: default recipe at MAXLEN=262144
+b13_ms64_256k|MAXSEQS=64 GMEM=0.90 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_cold_252000,lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8
+# b13_rssm_256k: ReplaySSM (b12_rssm winner) at MAXLEN=262144; block size 1344, KV pool +19%
+b13_rssm_256k|MAXSEQS=64 GMEM=0.90 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --use-replayssm' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_cold_252000,lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8
+# b13_ms64_256k_gmem93: default recipe, GMEM 0.93 -> larger KV pool for 256K concurrency
+b13_ms64_256k_gmem93|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_cold_252000,lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8

@@ -1,0 +1,14 @@
+# Batch 15: 256K concurrency (MNT 16K/32K, GMEM 0.94) + simple CPU KV offload + dense checkpoints (retention None)
+# base = b13_ms64_256k_gmem93: MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144
+# EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC nvfp4 draft head K=3 share
+# Compare conc4/conc8 against b13_ms64_256k_gmem93 (conc4 wall 3.97 s ttft_med 3541.7; conc8 wall 7.697 ttft_med 5136.9).
+# 1) MNT=16384: 12.6K fresh tail in one chunk (warm TTFT 914-922 ms in b14); measure conc4/conc8 too
+b15_mnt16k_conc|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 MNT=16384 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8
+# 2) MNT=32768: two 12.6K fresh tails can share one step if scheduler batches them; check KV pool cost
+b15_mnt32k_conc|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 MNT=32768 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8
+# 3) GMEM=0.94 + MNT=16384: recover KV pool (margin ~3.2 GiB); watch for OOM under conc8
+b15_gmem94_mnt16k|MAXSEQS=64 GMEM=0.94 MOE_BACKEND=humming MAXLEN=262144 MNT=16384 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8
+# 4) SimpleCPUOffloadConnector 24 GiB (fits ulimit -l 31 GiB): b14 OffloadingConnector crashed on os.memfd_create (python build lacks it)
+b15_kvoff_simple24|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 EXTRA_ENV='VLLM_USE_SIMPLE_KV_OFFLOAD=1' EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --kv-offloading-size 24' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3,lc_conc_240000_12000_4,lc_conc_240000_12000_8
+# 5) dense checkpoints (retention None) + MNT=16384: first follow-up hit 0.937 in b14_retnone (settle TTFT 1244 ms vs 16267 ms)
+b15_retnone_mnt16k|MAXSEQS=64 GMEM=0.93 MOE_BACKEND=humming MAXLEN=262144 MNT=16384 EXTRA_ARGS='--prefix-match-unit 64 --per-request-spec-decode-metrics summary --prefix-cache-retention-interval None' SPEC_CONFIG='{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"nvfp4_weight_only"}'|lc_warm_240000_12000_3

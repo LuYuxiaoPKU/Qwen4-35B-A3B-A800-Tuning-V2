@@ -1,0 +1,530 @@
+{
+ "ts": "2026-12-20 15:22:56",
+ "host": "127.0.0.1",
+ "port": 8125,
+ "summary": {
+  "lc_cold_252000": {
+   "ttft_ms": {
+    "n": 1,
+    "median": 16263.8,
+    "min": 16263.8,
+    "max": 16263.8
+   },
+   "prefill_tps": {
+    "n": 1,
+    "median": 15493.9,
+    "min": 15493.9,
+    "max": 15493.9
+   },
+   "decode_tps": {
+    "n": 1,
+    "median": 212.41,
+    "min": 212.41,
+    "max": 212.41
+   },
+   "prompt_tokens": 251990
+  },
+  "lc_warm_240000_12000_3": {
+   "cold_ttft_ms": {
+    "n": 1,
+    "median": 16333.0,
+    "min": 16333.0,
+    "max": 16333.0
+   },
+   "settle_hit_rate": {
+    "n": 1,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "settle_ttft_ms": {
+    "n": 1,
+    "median": 16399.2,
+    "min": 16399.2,
+    "max": 16399.2
+   },
+   "warm_ttft_ms": {
+    "n": 3,
+    "median": 990.0,
+    "min": 980.5,
+    "max": 994.7
+   },
+   "warm_prefill_tps": {
+    "n": 3,
+    "median": 254509.8,
+    "min": 253313.0,
+    "max": 256994.0
+   },
+   "warm_decode_tps": {
+    "n": 3,
+    "median": 141.37,
+    "min": 102.66,
+    "max": 160.66
+   },
+   "warm_hit_rate": {
+    "n": 3,
+    "median": 0.9499,
+    "min": 0.9499,
+    "max": 0.9499
+   },
+   "warm_fresh_tokens": {
+    "n": 3,
+    "median": 12617,
+    "min": 12617,
+    "max": 12617
+   },
+   "prompt_tokens": 251977
+  },
+  "lc_conc_240000_12000_4": {
+   "cold_ttft_ms": {
+    "n": 1,
+    "median": 16523.9,
+    "min": 16523.9,
+    "max": 16523.9
+   },
+   "settle_hit_rate": {
+    "n": 1,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "settle_ttft_ms": {
+    "n": 1,
+    "median": 16574.7,
+    "min": 16574.7,
+    "max": 16574.7
+   },
+   "agg_tps": {
+    "n": 1,
+    "median": 16.1,
+    "min": 16.1,
+    "max": 16.1
+   },
+   "ttft_ms_median": {
+    "n": 1,
+    "median": 3541.7,
+    "min": 3541.7,
+    "max": 3541.7
+   },
+   "ttft_ms_max": {
+    "n": 1,
+    "median": 3762.5,
+    "min": 3762.5,
+    "max": 3762.5
+   },
+   "warm_ttft_ms": {
+    "n": 4,
+    "median": 2998.05,
+    "min": 1432.0,
+    "max": 3762.5
+   },
+   "warm_decode_tps": {
+    "n": 4,
+    "median": 27.505,
+    "min": 6.08,
+    "max": 95.87
+   },
+   "hit_rate": {
+    "n": 1,
+    "median": 0.9499,
+    "min": 0.9499,
+    "max": 0.9499
+   },
+   "fresh_tokens_total": {
+    "n": 1,
+    "median": 50488,
+    "min": 50488,
+    "max": 50488
+   }
+  },
+  "lc_conc_240000_12000_8": {
+   "cold_ttft_ms": {
+    "n": 1,
+    "median": 16613.3,
+    "min": 16613.3,
+    "max": 16613.3
+   },
+   "settle_hit_rate": {
+    "n": 1,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "settle_ttft_ms": {
+    "n": 1,
+    "median": 16652.6,
+    "min": 16652.6,
+    "max": 16652.6
+   },
+   "agg_tps": {
+    "n": 1,
+    "median": 16.6,
+    "min": 16.6,
+    "max": 16.6
+   },
+   "ttft_ms_median": {
+    "n": 1,
+    "median": 5136.9,
+    "min": 5136.9,
+    "max": 5136.9
+   },
+   "ttft_ms_max": {
+    "n": 1,
+    "median": 7429.8,
+    "min": 7429.8,
+    "max": 7429.8
+   },
+   "warm_ttft_ms": {
+    "n": 8,
+    "median": 4599.85,
+    "min": 1400.0,
+    "max": 7429.8
+   },
+   "warm_decode_tps": {
+    "n": 8,
+    "median": 5.255,
+    "min": 2.76,
+    "max": 99.21
+   },
+   "hit_rate": {
+    "n": 1,
+    "median": 0.9499,
+    "min": 0.9499,
+    "max": 0.9499
+   },
+   "fresh_tokens_total": {
+    "n": 1,
+    "median": 100904,
+    "min": 100904,
+    "max": 100904
+   }
+  }
+ },
+ "raw": {
+  "lc_cold_252000": [
+   {
+    "prompt_tokens": 251990,
+    "completion_tokens": 16,
+    "ttft_ms": 16263.8,
+    "prefill_tps": 15493.9,
+    "decode_tps": 212.41,
+    "latency_s": 16.334,
+    "error": null,
+    "prefix_queries_delta": 251990.0,
+    "prefix_hits_delta": 0,
+    "hit_rate": 0.0,
+    "fresh_tokens": 251990,
+    "local_tokens": 251967
+   }
+  ],
+  "lc_warm_240000_12000_3": [
+   {
+    "prefix_local_tokens": 239981,
+    "cold": {
+     "prompt_tokens": 251975,
+     "completion_tokens": 8,
+     "ttft_ms": 16333.0,
+     "prefill_tps": 15427.4,
+     "decode_tps": 281.99,
+     "latency_s": 16.358,
+     "error": null
+    },
+    "settle": {
+     "prompt_tokens": 251975,
+     "completion_tokens": 8,
+     "ttft_ms": 16399.2,
+     "prefill_tps": 15365.1,
+     "decode_tps": 114.19,
+     "latency_s": 16.46,
+     "error": null,
+     "prefix_queries_delta": 251975.0,
+     "prefix_hits_delta": 0,
+     "hit_rate": 0.0,
+     "fresh_tokens": 251975
+    },
+    "warm": [
+     {
+      "prompt_tokens": 251977,
+      "completion_tokens": 16,
+      "ttft_ms": 994.7,
+      "prefill_tps": 253313.0,
+      "decode_tps": 141.37,
+      "latency_s": 1.101,
+      "error": null,
+      "prefix_queries_delta": 251977.0,
+      "prefix_hits_delta": 239360.0,
+      "hit_rate": 0.9499,
+      "fresh_tokens": 12617
+     },
+     {
+      "prompt_tokens": 251977,
+      "completion_tokens": 16,
+      "ttft_ms": 990.0,
+      "prefill_tps": 254509.8,
+      "decode_tps": 160.66,
+      "latency_s": 1.083,
+      "error": null,
+      "prefix_queries_delta": 251977.0,
+      "prefix_hits_delta": 239360.0,
+      "hit_rate": 0.9499,
+      "fresh_tokens": 12617
+     },
+     {
+      "prompt_tokens": 251977,
+      "completion_tokens": 16,
+      "ttft_ms": 980.5,
+      "prefill_tps": 256994.0,
+      "decode_tps": 102.66,
+      "latency_s": 1.127,
+      "error": null,
+      "prefix_queries_delta": 251977.0,
+      "prefix_hits_delta": 239360.0,
+      "hit_rate": 0.9499,
+      "fresh_tokens": 12617
+     }
+    ],
+    "warm_ttft_ms": [
+     994.7,
+     990.0,
+     980.5
+    ],
+    "warm_decode_tps": [
+     141.37,
+     160.66,
+     102.66
+    ],
+    "warm_ttft_median_ms": 990.0
+   }
+  ],
+  "lc_conc_240000_12000_4": [
+   {
+    "concurrency": 4,
+    "prefix_local_tokens": 239984,
+    "cold": {
+     "prompt_tokens": 251980,
+     "completion_tokens": 8,
+     "ttft_ms": 16523.9,
+     "prefill_tps": 15249.4,
+     "decode_tps": 281.77,
+     "latency_s": 16.549,
+     "error": null
+    },
+    "settle": {
+     "prompt_tokens": 251980,
+     "completion_tokens": 8,
+     "ttft_ms": 16574.7,
+     "prefill_tps": 15202.7,
+     "decode_tps": 113.55,
+     "latency_s": 16.636,
+     "error": null,
+     "prefix_queries_delta": 251980.0,
+     "prefix_hits_delta": 0.0,
+     "hit_rate": 0.0,
+     "fresh_tokens": 251980
+    },
+    "wall_s": 3.97,
+    "agg_tps": 16.1,
+    "total_tokens": 64,
+    "ttft_ms_median": 3541.7,
+    "ttft_ms_max": 3762.5,
+    "warm_ttft_ms": [
+     1432.0,
+     3541.7,
+     3762.5,
+     2454.4
+    ],
+    "warm_decode_tps": [
+     6.08,
+     44.3,
+     95.87,
+     10.71
+    ],
+    "prefix_queries_delta": 1007928.0,
+    "prefix_hits_delta": 957440.0,
+    "hit_rate": 0.9499,
+    "fresh_tokens": 50488,
+    "per_req": [
+     {
+      "prompt_tokens": 251982,
+      "completion_tokens": 16,
+      "ttft_ms": 1432.0,
+      "prefill_tps": 175967.4,
+      "decode_tps": 6.08,
+      "latency_s": 3.898,
+      "error": null,
+      "wall_s": 3.901
+     },
+     {
+      "prompt_tokens": 251982,
+      "completion_tokens": 16,
+      "ttft_ms": 3541.7,
+      "prefill_tps": 71147.0,
+      "decode_tps": 44.3,
+      "latency_s": 3.88,
+      "error": null,
+      "wall_s": 3.883
+     },
+     {
+      "prompt_tokens": 251982,
+      "completion_tokens": 16,
+      "ttft_ms": 3762.5,
+      "prefill_tps": 66972.0,
+      "decode_tps": 95.87,
+      "latency_s": 3.919,
+      "error": null,
+      "wall_s": 3.922
+     },
+     {
+      "prompt_tokens": 251982,
+      "completion_tokens": 16,
+      "ttft_ms": 2454.4,
+      "prefill_tps": 102666.6,
+      "decode_tps": 10.71,
+      "latency_s": 3.855,
+      "error": null,
+      "wall_s": 3.857
+     }
+    ]
+   }
+  ],
+  "lc_conc_240000_12000_8": [
+   {
+    "concurrency": 8,
+    "prefix_local_tokens": 239979,
+    "cold": {
+     "prompt_tokens": 251971,
+     "completion_tokens": 8,
+     "ttft_ms": 16613.3,
+     "prefill_tps": 15166.8,
+     "decode_tps": 150.75,
+     "latency_s": 16.66,
+     "error": null
+    },
+    "settle": {
+     "prompt_tokens": 251971,
+     "completion_tokens": 8,
+     "ttft_ms": 16652.6,
+     "prefill_tps": 15131.0,
+     "decode_tps": 112.84,
+     "latency_s": 16.715,
+     "error": null,
+     "prefix_queries_delta": 251971.0,
+     "prefix_hits_delta": 0.0,
+     "hit_rate": 0.0,
+     "fresh_tokens": 251971
+    },
+    "wall_s": 7.697,
+    "agg_tps": 16.6,
+    "total_tokens": 128,
+    "ttft_ms_median": 5136.9,
+    "ttft_ms_max": 7429.8,
+    "warm_ttft_ms": [
+     1400.0,
+     3559.5,
+     2453.6,
+     4062.8,
+     5136.9,
+     6751.9,
+     6197.0,
+     7429.8
+    ],
+    "warm_decode_tps": [
+     2.76,
+     3.74,
+     3.09,
+     4.3,
+     6.21,
+     18.81,
+     11.11,
+     99.21
+    ],
+    "prefix_queries_delta": 2015784.0,
+    "prefix_hits_delta": 1914880.0,
+    "hit_rate": 0.9499,
+    "fresh_tokens": 100904,
+    "per_req": [
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 1400.0,
+      "prefill_tps": 179984.2,
+      "decode_tps": 2.76,
+      "latency_s": 6.829,
+      "error": null,
+      "wall_s": 6.83
+     },
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 3559.5,
+      "prefill_tps": 70789.6,
+      "decode_tps": 3.74,
+      "latency_s": 7.565,
+      "error": null,
+      "wall_s": 7.566
+     },
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 2453.6,
+      "prefill_tps": 102696.9,
+      "decode_tps": 3.09,
+      "latency_s": 7.305,
+      "error": null,
+      "wall_s": 7.305
+     },
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 4062.8,
+      "prefill_tps": 62020.0,
+      "decode_tps": 4.3,
+      "latency_s": 7.553,
+      "error": null,
+      "wall_s": 7.554
+     },
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 5136.9,
+      "prefill_tps": 49052.0,
+      "decode_tps": 6.21,
+      "latency_s": 7.553,
+      "error": null,
+      "wall_s": 7.556
+     },
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 6751.9,
+      "prefill_tps": 37318.9,
+      "decode_tps": 18.81,
+      "latency_s": 7.549,
+      "error": null,
+      "wall_s": 7.552
+     },
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 6197.0,
+      "prefill_tps": 40660.3,
+      "decode_tps": 11.11,
+      "latency_s": 7.547,
+      "error": null,
+      "wall_s": 7.549
+     },
+     {
+      "prompt_tokens": 251973,
+      "completion_tokens": 16,
+      "ttft_ms": 7429.8,
+      "prefill_tps": 33913.7,
+      "decode_tps": 99.21,
+      "latency_s": 7.581,
+      "error": null,
+      "wall_s": 7.584
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "ceval_cn": {
+  "suite": "ceval_cn",
+  "n": 171,
+  "pass": 107,
+  "pass_rate": 0.6257,
+  "n_valid": 171,
+  "errors": 0,
+  "avg_completion_tokens": 27.4,
+  "avg_reasoning_tokens": 0.0
+ },
+ "gsm8k": {
+  "suite": "gsm8k",
+  "n": 1319,
+  "pass": 1278,
+  "pass_rate": 0.9689,
+  "n_valid": 1319,
+  "errors": 0,
+  "avg_completion_tokens": 216.1,
+  "avg_reasoning_tokens": 59.2
+ },
+ "mmlupro": {
+  "suite": "mmlupro",
+  "n": 196,
+  "pass": 103,
+  "pass_rate": 0.5255,
+  "n_valid": 196,
+  "errors": 0,
+  "avg_completion_tokens": 37.6,
+  "avg_reasoning_tokens": 0.0
+ },
+ "humaneval": {
+  "suite": "humaneval",
+  "n": 164,
+  "pass": 155,
+  "pass_rate": 0.9451,
+  "n_valid": 164,
+  "errors": 0,
+  "avg_completion_tokens": 278.9,
+  "avg_reasoning_tokens": 0.0
+ }
+}
